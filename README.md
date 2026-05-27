@@ -14,3 +14,5 @@ See [docs/DNS.md](docs/DNS.md).
 ## Deploy
 
 GitHub: `gcrispin59/www-praetorspectral` → Netlify site `www-praetorspectral`.
+
+**Note:** Visiting https://www-praetorspectral.netlify.app redirects to https://praetorspectral.com (expected).
